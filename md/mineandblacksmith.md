@@ -9,7 +9,7 @@
 
 * Mining（採掘）スキルを使うと、その辺の岩から鉱石を入手できる。
 * 掘った鉱石はBlacksmithing（鍛冶）スキルで様々なアイテムに加工できる。
-* 採掘用のMining Axe（採掘斧）や鍛冶用のBlacksmith Hummer （鍛冶用ハンマー）は材料があればBlacksmithingスキルで自作できるけど、鍛冶屋とか工房とか雑貨屋で買う方が早いぞ多分。
+* 採掘用のMining Axe（採掘斧）や鍛冶用のBlacksmith Hummer（鍛冶用ハンマー）は材料があればBlacksmithingスキルで自作できるけど、鍛冶屋とか工房とか雑貨屋で買う方が早いぞ多分。
 
 ### 長いまとめ
 
@@ -37,7 +37,7 @@
 
 1. **レッツ修理ング！**
 
-    　Blacksmithingスキルの使用条件を満たして（つまり、Blacksmith Hammerを装備して）いると、消耗した金属製装備を修理することができる。メニューバーの『Action』から『Repair』を選ぼう。
+    　Blacksmithingスキルの使用条件を満たして（つまり、Forgeの前でBlacksmith Hammerを装備して）いると、消耗した金属製装備を修理することができる。メニューバーの『Action』から『Repair』を選ぼう。
 
     　修理できるのは現在のスキルレベルで自作可能な装備だけで、材料は消費せず、成功率は100％だ。ただしスキル経験値は入らない。
 
@@ -47,11 +47,9 @@
 
     　BlacksmithingスキルはWoodcraftingスキルと並んで物理職には重要な装備調達手段であると同時に金策手段でもある。
 
-    　Blacksmithingスキルで作ったアイテムは鍛冶屋とかで売り飛ばすことができる。普通は既に店内の炉の前に居るはずなので、メニューのActionから『Sell』を選んで売ってみよう。アイテムが売れない時は2分くらい待つと売れるようになったりならなかったりするぞ。
+    　Blacksmithingスキルで作ったアイテムは武器屋とか防具屋で売り飛ばすことができる。持てる限界まで作ったら鍛冶屋からそれぞれの店に移動して、メニューのActionから『Sell』を選んで売ってみよう。アイテムが売れない時は2分くらい待つと売れるようになったりならなかったりするぞ。一部の制作物は鍛冶屋でも売れるようだけど、金策（ないしレベル上げ）の効率が良い物は大抵鍛冶屋では駄目な感じだ。
 
-    　Blacksmithingスキルで作る多くの装備はスタックできないので、店で売れないタイミングで作り続けるとあっという間にInventoryが埋まってしまう。そんな時は作った装備を一旦地面に落とすなどして、売れるようになったら拾い直してまとめて売り飛ばそう。地面に落としたアイテムは現行バージョンでは10分くらいで消えてしまうが、上にキャラクターが乗っている限りは自然に消えることはない、はずだ。
-
-    　将来的にBlacksmithingスキルが十分に高くなって制作で失敗しにくくなれば、店で買ったIngotを加工してそのまま売るだけでも利益が出るようになる、はずだ……けど、多分IngotとBoardを組み合わせて作る装備の方が稼ぎ効率が良いはずだ。
+    　将来的にBlacksmithingスキルが十分に高くなって制作で失敗しにくくなれば、店で買ったIngotを加工してそのまま売るだけでも利益が出るようになる、はずだ……けど、どれくらいのレベルになればそんなことができるようになるのかは良く分からないな。
 
 ### 余談
 
@@ -64,3 +62,82 @@
 　磁鉄鉱はマグマが冷えるとできやすいので、Oberin世界は物凄く火山活動が活発なのかも知れない。また、地表に露出した岩から容易に磁鉄鉱が掘れるということは、地殻変動で地中にあった鉱床が地上に露出してしまっているのだろう。つまりOberin世界は火山と地震がむちゃ多い。日本かな？
 
 　もしかしたらOberinの世界には局所的に磁場が強すぎて方位磁石がぐるんぐるん回ったり渡り鳥がぐるんぐるん回ったりする場所があちらこちらにあるのかも知れない。まあそもそもあの世界に地球のような地磁気があるとは限らないんだが……そう言えば、東西南北の方角の概念はあるのに方位磁石とか見たことないな。ここまで考えて敢えてそうしているのならちょっと凄いんだけど、どうかなあ？　機会があればインタビューしてみたいものだ。
+
+### 参考：各スキルが上がるまでに必要だった経験値について
+
+?? Mining
+<pre>
+[2026-10-17 22:05:20]: Mining 1 -> 2
+  Success 89, Fail 222 (28.6%)
+  ================================================
+            Ferrite  80
+      Black Ferrite   3
+       Blue Crystal   2
+  Imperfect Ferrite   1
+     Orange Crystal   1
+      Green Crystal   1
+      Black Crystal   1
+[2026-10-17 22:28:41]: Mining 2 -> 3
+  Success 88, Fail 174 (33.6%)
+  ================================================
+            Ferrite  81
+  Imperfect Ferrite   3
+      Black Crystal   2
+     Orange Crystal   1
+      Black Ferrite   1
+[2026-10-25 21:37:51]: Mining 3 -> 4
+  Success 172, Fail 283 (37.8%)
+  ================================================
+            Ferrite  156
+  Imperfect Ferrite    6
+      Black Ferrite    6
+      Black Crystal    2
+        Red Crystal    1
+       Fire Crystal    1
+</pre>
+
+?? Blacksmithing
+<pre>
+[2026-10-17 23:31:29]: Blacksmithing 1 -> 2
+Blacksmithing skill level has increased.
+  Start 174, Success 99, Fail 74 (57.2%)
+  ================================================
+  Etc.  99 (57.2%)
+[2026-11-16 21:18:34]: Blacksmithing 2 -> 3
+Blacksmithing skill level has increased.
+  Start 133, Success 100, Fail 33 (75.2%)
+  ================================================
+  Etc.  100 (75.2%)
+[2026-11-23 17:16:43]: Blacksmithing 3 -> 4
+Blacksmithing skill level has increased.
+  Start 225, Success 200, Fail 25 (88.9%)
+  ================================================
+  Etc.  200 (88.9%)
+[2026-11-25 21:49:10]: Blacksmithing 4 -> 5
+Blacksmithing skill level has increased.
+  Start 242, Success 138, Fail 104 (57.0%)
+  ================================================
+  Mace (+10)  87 (47.0%)
+        Etc.  51 (91.1%)
+[2026-11-28 22:25:51]: Blacksmithing 5 -> 6
+Blacksmithing skill level has increased.
+  Start 324, Success 158, Fail 166 (48.8%)
+  ================================================
+  War Hammer (+10)  156 (48.4%)
+        Mace (+10)    1
+       Flail (+10)    1
+[2026-11-30 21:17:51]: Blacksmithing 6 -> 7
+Blacksmithing skill level has increased.
+  Start 527, Success 268, Fail 259 (50.9%)
+  ================================================
+               Sickle (+10)  257 (49.8%)
+           War Hammer (+10)    3 (150.0%) ← 何か集計処理がおかしいなあ…
+                Spear (+10)    1
+  Closed Plate Helmet (+10)    1
+         Chain Breast (+10)    1
+      Chain Mail Legs (+10)    1
+      Chain Mail Arms (+10)    1
+    Chain Mail Gloves (+10)    1
+         Metal Shield (+10)    1
+               Dagger (+10)    1
+</pre>

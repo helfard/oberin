@@ -37,7 +37,7 @@
 
 - [Applications for Oberin](https://s-ohno.sakura.ne.jp/oberin/)
 
-    　古参プレイヤーのnanasisanがAIで作ったMac用ツール類の置き場。
+    　古参プレイヤーのnanasisanがAIで作ったMac用のツール類の置き場。
 
 ### プレイヤーのサイト（英語）
 

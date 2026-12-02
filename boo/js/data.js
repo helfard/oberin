@@ -1966,6 +1966,7 @@ const CRAFT = {
         level: 4,
         resource: {
             'Leather Hide': 1,
+            'Bottle of Gray Dye': 1,
         },
         skillName: 'Tailoring',
     },
@@ -1997,7 +1998,6 @@ const CRAFT = {
         level: 4,
         resource: {
             'Leather Hide': 1,
-            'Bottle of Brown Dye': 1,
         },
         skillName: 'Tailoring',
     },

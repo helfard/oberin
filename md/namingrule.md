@@ -17,7 +17,7 @@
 
 > **Character name rules:** use a proper fantasy-style name. Do not use offensive language, titles, sentences, animal or monster names, or anything that may imply you are Oberin staff. Character approval is handled by Game Masters.
 
-　**キャラクター名のルール：** ファンタジー風の適切な名前を使用してください。公序良俗に反する言葉、肩書きを意味する単語、文章になっているもの、動物やモンスターの名前、あなたがOberinの運営スタッフであると誤認させるような名前は使用しないでください。キャラクター名はゲームマスターによる審査を経て承認されます。
+　**キャラクター名のルール：**ファンタジー風の適切な名前を使用してください。公序良俗に反する言葉、肩書きを意味する単語、文章になっているもの、動物やモンスターの名前、あなたがOberinの運営スタッフであると誤認させるような名前は使用しないでください。キャラクター名はゲームマスターによる審査を経て承認されます。
 
 ---
 
