@@ -99,35 +99,29 @@
 ?? Blacksmithing
 <pre>
 [2026-10-17 23:31:29]: Blacksmithing 1 -> 2
-Blacksmithing skill level has increased.
   Start 174, Success 99, Fail 74 (57.2%)
   ================================================
   Etc.  99 (57.2%)
 [2026-11-16 21:18:34]: Blacksmithing 2 -> 3
-Blacksmithing skill level has increased.
   Start 133, Success 100, Fail 33 (75.2%)
   ================================================
   Etc.  100 (75.2%)
 [2026-11-23 17:16:43]: Blacksmithing 3 -> 4
-Blacksmithing skill level has increased.
   Start 225, Success 200, Fail 25 (88.9%)
   ================================================
   Etc.  200 (88.9%)
 [2026-11-25 21:49:10]: Blacksmithing 4 -> 5
-Blacksmithing skill level has increased.
   Start 242, Success 138, Fail 104 (57.0%)
   ================================================
   Mace (+10)  87 (47.0%)
         Etc.  51 (91.1%)
 [2026-11-28 22:25:51]: Blacksmithing 5 -> 6
-Blacksmithing skill level has increased.
   Start 324, Success 158, Fail 166 (48.8%)
   ================================================
   War Hammer (+10)  156 (48.4%)
         Mace (+10)    1
        Flail (+10)    1
 [2026-11-30 21:17:51]: Blacksmithing 6 -> 7
-Blacksmithing skill level has increased.
   Start 527, Success 268, Fail 259 (50.9%)
   ================================================
                Sickle (+10)  257 (49.8%)
