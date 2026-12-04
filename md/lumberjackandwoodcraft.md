@@ -84,13 +84,11 @@
     Log  78
   Amber  22
 [2026-09-13 21:43:50]: Lumberjacking 3 -> 4
-Lumberjacking skill level has increased.
   Success 200, Fail 234 (46.1%)
   ================================================
     Log  165
   Amber   35
 [2026-09-24 21:13:57]: Lumberjacking 4 -> 5
-Lumberjacking skill level has increased.
   Success 400, Fail 418 (48.9%)
   ================================================
     Log  340
