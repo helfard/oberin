@@ -32,9 +32,9 @@
 
     　Logs フォルダの場所はデフォルトでは、
 
-    Windows版： `C:\Users\[User Name]\AppData\Local\Oberin_BE\Logs`
+    Windows版：`C:\Users\[User Name]\AppData\Local\Oberin_BE\Logs`
 
-    Mac版： `/Users/[User Name]/Library/Application Support/Oberin_BE/Logs`
+    Mac版：`/Users/[User Name]/Library/Application Support/Oberin_BE/Logs`
 
     （`[User Name]`のところは人によって違うので注意）
 
@@ -99,6 +99,7 @@
 * AnatomyやMeditation・Tamingは特にスキル経験値的には無意味と思われるデータを集計して表示しているが、これはわざとである。
 * 現時点ではSpecial/○○やPoisoning/Stealthには対応していない。何故なら私がDruidとRangerのキャラクターしか持っていないため、他のクラスの固有スキルのログがどうなっているのか分からないからだ。そのうち何とかする。
 * このツールは『どのくらいでレベルアップしたのか？』を検証するために作られたものであり、作者の個人的なポリシーにより **『あとどのくらいでレベルアップするか？』には対応しない**（表示されたデータから一応そういうのを計算することはできるけど手作業でやってくれ）。スキルレベルなんて適当にやってりゃそのうち勝手に上がるもんだよ。
+* Magery/DruidのRevealを使うとDetecting Hiddenの成功/失敗数がカウントされてしまうという不具合があるが、上手い解決法が思いつかないのでそのままにしてある。
 
 ## 余談
 

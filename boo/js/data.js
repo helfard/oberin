@@ -80,6 +80,7 @@ const LOG = {
         fail: 'You fail to cook the food.'
     },
     'Detecting Hidden': {
+        // これではRevealのログを誤検出してしまうのだがどうしたものか？
         success: 'Hidden creatures are revealed.',
         fail: 'No hidden creatures are detected.'
     },

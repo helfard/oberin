@@ -97,6 +97,7 @@ It also outputs data on how much and in what ways you used those skills.
 * Anatomy, Meditation, and Taming aggregate and display data that is likely meaningless in terms of skill experience, but this is intentional.
 * At present, Special/etc., Poisoning, and Stealth are not supported. This is because I only own a Druid or Ranger character, so I don't know what the logs for other classes' unique skills look like. I'll figure something out eventually.
 * This tool was created to investigate "how long did it take to level up?", and due to the author's personal policy, **it does not support "how much longer until the next level?"** (Though you can technically calculate that kind of thing from the displayed data, please do it manually). Skill levels are something that naturally go up on their own if you just casually play.
+* There is a bug whereby casting ‘Reveal’ spell of Magery/Druid causes the number of successful and failed ‘Detecting Hidden’ attempts to be counted, but as I cannot think of a good solution, I have left it as it is.
 
 ## Side note
 
