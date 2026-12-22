@@ -63,7 +63,7 @@
                         
                         // タイトル（指定コメント）があればそれを優先、なければhref（URL）をツールチップに設定
                         const linkTitle = title || href;
-                        return `<a href="${href}" title="${linkTitle}" target="_blank" rel="noopener noreferrer">${text}</a>`;
+                        return `<a href="${href}" title="${linkTitle}" rel="noopener noreferrer">${text}</a>`;
                     }
                 }
             });
